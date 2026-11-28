@@ -8,7 +8,7 @@
 
 ### The SK Automated Appointment System aims to address the difficulties encountered by the Sangguniang Kabataan (SK) in managing appointments, youth records, and community announcements. The traditional manual process of scheduling appointments can lead to delays, scheduling conflicts, and inconvenience for residents who need to visit the SK office. Additionally, collecting and organizing Katipunan ng Kabataan (KK) profiling information manually can be time-consuming and may result in incomplete or disorganized records. Important announcements about SK programs, activities, events, and other community updates may also fail to reach the youth on time. Through this system, these problems can be minimized by providing an organized digital platform for appointment scheduling, KK profiling, and sharing important announcements.
 
-## Project Objectives
+## 📋 Project Objectives
 
 ### The main objective of the SK Automated Appointment System is to develop a digital platform that improves the management of appointments, youth profiling, and announcements of the Sangguniang Kabataan (SK) office.
 
