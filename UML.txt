@@ -1,0 +1,41 @@
+SK AUTOMATED APPOINTMENT SYSTEM — GUI CLASS RELATIONSHIPS
+
+                 <<abstract>>
+                     User
+          ---------------------------
+          - id: String
+          - name: String
+          - email: String
+          ---------------------------
+          + getRole(): String
+                     ^
+          ___________|____________
+          |           |          |
+       Resident   SKOfficial   SKStaff
+
+Appointment
+- id: int
+- residentName: String
+- email: String
+- service: String
+- date: LocalDate
+- purpose: String
+- status: String
+
+Main (JFrame)
+- appointments: List<Appointment>
+- services: List<String>
+- announcements: List<String>
+- currentUser: User
++ showLogin()
++ showDashboard()
++ residentBookingPanel()
++ managementPanel()
++ servicePanel()
++ announcementPanel()
+
+OOP:
+- Abstraction: User is abstract.
+- Inheritance: Resident, SKOfficial, SKStaff extend User.
+- Polymorphism: subclasses override getRole().
+- Encapsulation: class fields are private.
