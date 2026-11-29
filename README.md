@@ -42,7 +42,7 @@ Specifically, the project aims to:
 
 ## Known limitations
 
-### ⚠️ The SK Automated Appointment System has the following limitations:
+## ⚠️ The SK Automated Appointment System has the following limitations:
 
 1. **Internet Connection Dependency** – Users must have an internet connection to access and use the system.
 
@@ -60,9 +60,7 @@ Specifically, the project aims to:
 
 8. **System Maintenance** – System updates, technical issues, or server interruptions may temporarily affect the availability and performance of the application.
 
-## Future improvements
-
-### ## 🚀 Future Improvements
+## 🚀 Future Improvements
 
 The SK Automated Appointment System may be enhanced in the future through the following improvements to provide better services, accessibility, and user experience:
 
@@ -77,9 +75,7 @@ The SK Automated Appointment System may be enhanced in the future through the fo
 
 These improvements aim to make the system more reliable, user-friendly, secure, and effective in supporting the digital services of the Sangguniang Kabataan.
 
-## Project contributors
-
-### 👥 Project Contributors
+## 👥 Project contributors
 
 | Name | Role |
 |---|---|
